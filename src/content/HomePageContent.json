@@ -5,9 +5,27 @@
     },
     "aboutMeSection": {
         "title": "About Me",
-        "paragraph1": "Hi there! I’m Aiden Harrington, a software engineer based in Vancouver. After earning my Bachelor of Science in Computer Science from UBC, I blend my passion for software development with my love for hockey (Go Canucks!), reading, gaming, road biking, and working out.",
-        "paragraph2": "What really excites me about software development is the problem-solving aspect and my fascination with technology, especially when I was first introduced and software felt like magic to me. My curiosity about how code could create the incredible applications I used is what led me here, and there’s something incredibly rewarding about building apps and tools that people actually use and enjoy.",
-        "paragraph3": "In my professional experience, I’ve found great fulfillment in mentoring others and leading projects that make a meaningful impact. I’ve had the opportunity to mentor several interns which has been a tremendously rewarding experience. Helping others grow and guiding them through challenges has helped me learn more about my strengths and weaknesses as well as deepening my understanding of team dynamics and the importance of clear communication. Leading projects has also been a major learning experience for me. It helped me better understand the business side of software development by immersing myself in the challenges of project planning, collaborating with different partners, and balancing the priorities of multiple teams.",
-        "paragraph4": "Whether it's hitting a new biking milestone or diving into the latest tech, I’m always looking for ways to grow and push myself further. I’m excited to keep learning, and I’d love to connect with others who share that same passion."
+        "chunks": [
+            {
+                "paragraphs": [
+                    "Hi there! I’m Aiden Harrington, a software engineer based in Vancouver. After earning my Bachelor of Science in Computer Science from UBC, I blend my passion for software development with my love for hockey (Go Canucks!), reading, gaming, road biking, and working out."
+                ]
+            },
+            {
+                "paragraphs": [
+                    "What really excites me about software development is the problem-solving aspect and my fascination with technology, especially when I was first introduced and software felt like magic to me. My curiosity about how code could create the incredible applications I used is what led me here, and there’s something incredibly rewarding about building apps and tools that people actually use and enjoy."
+                ]
+            },
+            {
+                "paragraphs": [
+                    "In my professional experience, I’ve found great fulfillment in mentoring others and leading projects that make a meaningful impact. I’ve had the opportunity to mentor several interns which has been a tremendously rewarding experience. Helping others grow and guiding them through challenges has helped me learn more about my strengths and weaknesses as well as deepening my understanding of team dynamics and the importance of clear communication. Leading projects has also been a major learning experience for me. It helped me better understand the business side of software development by immersing myself in the challenges of project planning, collaborating with different partners, and balancing the priorities of multiple teams."
+                ]
+            },
+            {
+                "paragraphs": [
+                    "Whether it's hitting a new biking milestone or diving into the latest tech, I’m always looking for ways to grow and push myself further. I’m excited to keep learning, and I’d love to connect with others who share that same passion."
+                ]
+            }
+        ]
     }
 }
