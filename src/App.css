@@ -830,6 +830,13 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   }
 }
 
+.chunk.chunk-welcome {
+  height: 100vh;
+  max-height: 100vh;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
 /* Contact Page Styling */
 .container.py-4 {
   max-width: 800px;
